@@ -1,16 +1,22 @@
-## Hi there 👋
+## Hi, I'm Ali 👋
 
-<!--
-**akdilali/akdilali** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Data Engineer based in Istanbul, building data warehouses and ETL pipelines across payments, banking, telecom and health tourism.
 
-Here are some ideas to get you started:
+I currently develop and operate the data warehouse at **Edenred Türkiye** on PostgreSQL: Azure Data Factory for ingestion, dbt for transformation, Kestra for orchestration, with source reconciliation and data quality monitoring on top.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Before that I designed the treasury data model and datamart at **Akbank** with Oracle and Informatica PowerCenter, and worked on Hadoop, Spark and Airflow pipelines at **Vodafone**.
+
+### What I work with
+
+- **Warehousing:** dbt, dimensional modeling, SCD, incremental loads, data quality testing
+- **Databases:** PostgreSQL, Oracle, SQL Server, BigQuery
+- **Orchestration & ETL:** Kestra, Airflow, Azure Data Factory, Informatica PowerCenter
+- **Big data:** Spark, PySpark, Hive, HDFS, Sqoop, Kafka
+- **Languages:** SQL, PL/SQL, Python, Bash
+- **Platform:** Linux, Docker, Git, Azure DevOps, AWS, Google Cloud
+
+Most of my professional work lives in private repositories; the public ones here are earlier side projects.
+
+### Get in touch
+
+[LinkedIn](https://www.linkedin.com/in/ali-akdil) · aliakdil68@gmail.com
