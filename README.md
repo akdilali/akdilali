@@ -17,6 +17,11 @@ Before that I designed the treasury data model and datamart at **Akbank** with O
 
 Most of my professional work lives in private repositories; the public ones here are earlier side projects.
 
+### Side projects
+
+- **[KareKafa](https://apps.apple.com/tr/app/id6766309940)** – a Turkish crossword puzzle app for iOS, published on the App Store. No accounts, no ads, works fully offline.
+- **[FilingWatch Bot](https://github.com/akdilali/filingwatch-bot)** – a Python bot that watches new USPTO trademark filings and posts the most interesting ones to X.
+
 ### Get in touch
 
 [LinkedIn](https://www.linkedin.com/in/ali-akdil) · aliakdil68@gmail.com
