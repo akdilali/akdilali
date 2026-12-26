@@ -21,6 +21,7 @@ Most of my professional work lives in private repositories; the public ones here
 
 - **[KareKafa](https://apps.apple.com/tr/app/id6766309940)** – a Turkish crossword puzzle app for iOS, published on the App Store. No accounts, no ads, works fully offline.
 - **[FilingWatch Bot](https://github.com/akdilali/filingwatch-bot)** – a Python bot that watches new USPTO trademark filings and posts the most interesting ones to X.
+- **[Telegram Message Assistant](https://github.com/akdilali/telegram-message-assistant)** – a personal assistant bot on Cloudflare Workers and D1 that triages phone messages into Telegram and keeps tasks, notes and reminders.
 
 ### Get in touch
 
